@@ -4,7 +4,7 @@ public class ExternalStorage extends Internalstorage {
 	
 	public static void main(String[] args) {
 		
-		browser("https://www.facebook.com/");
+		browser("https://www.instagram.com/");
 		
 		findID("//input[@name='email']");
 		
